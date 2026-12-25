@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Skill Agent</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main>
+    <p class="eyebrow">Learn free · Build a skill · Earn a certificate</p>
+    <h1>Student Skill Agent</h1>
+    <p class="sub">Tell me what you love. I will help you find a skill and learn it free.</p>
+
+    <section class="card">
+      <h2>1. What do you love?</h2>
+      <div class="chips" id="interests">
+        <button data-interest="computers">Computers</button>
+        <button data-interest="design">Design</button>
+        <button data-interest="business">Business</button>
+        <button data-interest="language">Language</button>
+        <button data-interest="numbers">Numbers</button>
+        <button data-interest="helping">Helping people</button>
+      </div>
+      <div id="skills"></div>
+    </section>
+
+    <section class="card" id="pathCard" hidden>
+      <h2>2. Your free learning path</h2>
+      <h3 id="skillTitle"></h3>
+      <ol id="steps"></ol>
+      <h3>Free resources</h3>
+      <ul id="resources"></ul>
+    </section>
+
+    <section class="card">
+      <h2>3. Ask Nova a doubt</h2>
+      <input id="question" placeholder="Example: What is Python? Explain simply">
+      <button class="primary" id="askBtn">Ask Nova</button>
+      <p id="answer"></p>
+    </section>
+
+    <section class="card">
+      <h2>4. Certificate — ₹99</h2>
+      <p>Pay with Razorpay/UPI to unlock your project certificate.</p>
+      <p class="note">Test mode: no real money moves in this first version.</p>
+      <button class="primary" id="payBtn">Pay ₹99 with UPI (test)</button>
+      <p id="payMsg"></p>
+      <button id="certBtn" disabled>Download certificate</button>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
